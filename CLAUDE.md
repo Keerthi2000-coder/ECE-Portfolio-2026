@@ -17,15 +17,15 @@ The private `Portfolio Agent/` folder (not in git) holds the full session knowle
 | --- | --- | --- |
 | Home | `index.html` | Name, professional photo (no filters), **2-paragraph professional bio** (diverse EC communities + future goals), **personalized land acknowledgement**, competencies, experience, education, availability, contact (email + LinkedIn only) |
 | Cover Letter & Resume | `cover-letter.html` | Resume first (highlights, competencies, embedded resume PDF), then the cover letter text |
-| Philosophy of Teaching & Learning | `philosophy.html` | Core belief, extracted **"I believe" statements**, 5 facets + Reggio Emilia (theory + practice), PTL PDF |
-| Curriculum & Pedagogy (dropdown) | `curriculum-pedagogy.html` | Hub with cards for A–E + teaching approaches, age groups, planning cycle |
-| ↳ A. Pedagogical Documentation | `pedagogical-documentation.html` | ECE 245 "Colouring with Chalk" group doc, her contributions, PDF, CCEYA / regulation links |
-| ↳ B. Learning Story | `learning-story.html` | *Coming soon* placeholders |
-| ↳ C. Detailed Responsive Inclusive Plans | `inclusive-plans.html` | *Coming soon* placeholders for Plan 1 and Plan 2 |
-| ↳ D. Meaningful Artifacts | `meaningful-artifacts.html` | *Coming soon* placeholders for 3 artifacts |
-| ↳ E. Resources Used in Practice | `resources-in-practice.html` | *Coming soon* placeholders for 3 resources |
-| Continuous Professional Learning | `continuous-learning.html` | 5 S.M.A.R.T. goal cards (Child, Family, Colleagues, Community, Environment; *coming soon*), diploma progress, learning timeline, Tutor Skills certificate, certifications |
-| References | `references.html` | **APA reference list (alphabetical)** for every source in the portfolio, then professional references |
+| Philosophy of Teaching & Learning | `philosophy.html` | "A Bridge from First Wonders to Big Ideas": core belief + commitment beside the poster image, extracted **"I believe" statements**, 5 facets + STEAM blueprint (theory, practice, setting tags), PTL PDF |
+| Curriculum & Pedagogy (dropdown) | `curriculum-pedagogy.html` | Hub with cards for A–E (all Published) + **Curriculum Contributions** (8 cards + PDF) + teaching approaches, age groups, planning cycle |
+| ↳ A. Pedagogical Documentation | `pedagogical-documentation.html` | Her 8 documentations (cards + PDF), 5 questions, narrative *coming soon*; then ECE 245 "Colouring with Chalk" group doc + regulation links |
+| ↳ B. Learning Story | `learning-story.html` | 8 learning stories (cards + PDF); narrative *coming soon* |
+| ↳ C. Detailed Responsive Inclusive Plans | `inclusive-plans.html` | Leaf Line-Up + Number Adventure (details, photos via page images, her reflections); Mentor feedback *pending* |
+| ↳ D. Meaningful Artifacts | `meaningful-artifacts.html` | 3 artifacts with narratives + PDF |
+| ↳ E. Resources Used in Practice | `resources-in-practice.html` | 3 children's books with narratives + PDF |
+| Continuous Professional Learning | `continuous-learning.html` | S.M.A.R.T. goals: ECE pathway (5) + OCT pathway (5), each with 2 strategies + PDFs; diploma progress, learning timeline, Tutor Skills certificate, certifications |
+| References | `references.html` | **APA reference list (alphabetical)**: exactly the 18 sources cited in the Nov27 documents (user's choice, 2026-11-27); then professional references |
 
 The **Statement of Originality & Authenticity** is in the footer of every page (required on every page).
 
@@ -62,9 +62,13 @@ Handout word counts: reflective narratives ~100–150 words (A, B, D, E), ~100�
 tools/sync-layout.js        shared header/footer/originality/subnav generator (run after changes)
 assets/css/style.css        the only stylesheet (tokens in :root at the top; handout components at the end)
 assets/js/main.js           the only script (see Interactions)
-assets/img/                 keerthika-graduate-pop.png (hero: illustrated cut-out, waist-up, transparent PNG made from "Cartoon Graduate Holding Diploma.png" with Portfolio Agent/scripts/remove-black-bg.ps1; shown as `.portrait.pop` with no frame/orbit), keerthika-avatar.jpg (welcome popup face crop), keerthika-graduate-mini.png (small full-length figure on the right of every inner-page hero; injected by tools/sync-layout.js as `.hero-figure`, shown only at >=1100px), keerthika-graduation-portrait.jpg (photo version, currently unused), keerthika-graduation-diploma.jpg (About; square crop of the diploma photo)
+assets/img/                 keerthika-graduate-pop.png (hero: illustrated cut-out, waist-up, transparent PNG made from "Cartoon Graduate Holding Diploma.png" with Portfolio Agent/scripts/remove-black-bg.ps1; shown as `.portrait.pop` with no frame/orbit), keerthika-avatar.jpg (welcome popup face crop), keerthika-graduate-mini.png (small full-length figure on the right of every inner-page hero; injected by tools/sync-layout.js as `.hero-figure`, shown only at >=1100px), keerthika-graduation-portrait.jpg (photo version, currently unused), keerthika-graduation-diploma.jpg (no longer shown: the About photo was removed 2026-11-27; About shows a degree details card instead)
 assets/docs/application/    resume, cover letter, professional references PDFs (published)
-assets/docs/coursework/     philosophy + pedagogical documentation PDFs (published; ped doc has its title page removed)
+assets/docs/coursework/     philosophy PDF + ECE 245 group documentation PDF (title pages removed)
+assets/docs/curriculum/     Curriculum Contributions + A–E PDFs (Nov27; title pages removed)
+assets/docs/goals/          S.M.A.R.T. goals PDFs (ECE, OCT)
+assets/img/docs/            WebP page previews used on the pages (made with Portfolio Agent/scripts/pdf-tools/previews.mjs)
+Nov27/                      raw documents she sent 2026-11-27 (gitignored; originals also in Source Documents/5 - …)
 assets/docs/certificates/   certificates (published; never the OCT certificate/card)
 Source Documents/           original files as received. NOT published (gitignored)
 .nojekyll                   GitHub Pages serves files as-is
@@ -132,16 +136,20 @@ If `git push` fails with "terminal prompts disabled": `$env:GCM_INTERACTIVE='alw
 | Pedagogical documentation | ECE 245 "Colouring with Chalk" group documentation |
 | Certificate + Tutor Doctor modules | Tutor Skills certificate (2025-10-31, 2 CPD credits) |
 | Professional references | "Professional References With Gold Circle Website" PDF |
+| Resume, cover letter, philosophy, A–E, contributions, S.M.A.R.T. goals (current) | Her Nov27 PDFs (`Source Documents/5 - Nov 27 2026 Portfolio Documents/`); full notes in `Portfolio Agent/docs/04` |
 
-## Still needed from Keerthika (handout items)
+## Still needed from Keerthika (as of 2026-11-27)
 
-1. **Personalized land acknowledgement** from her Land-Based Learning class (the current text is the Humber-style statement the handout says not to use).
-2. **Revised cover letter PDF**: professor's feedback, max 3 pages, no home address or phone, no title page; should print the new portfolio URL and say OCT certified. (Resume done 2026-11-13: rebuilt from her resume text with the ECE-Portfolio-2026 URL, OCT certified, no address/phone.)
-3. **A. reflective narrative** (100–150 words).
-4. **B. Learning story** (with photos, anonymous, no title page) + narrative.
-5. **C. Two responsive inclusive plans**: plan, set-up photos, children engaging (if possible), Mentor Educator feedback, narrative (100–125 words).
-6. **D. Three meaningful artifacts** + narratives.
-7. **E. Three resources** + narratives.
-8. **Five S.M.A.R.T. goals** (first three months of employment) + 2 strategies each.
-9. Confirm the PTL PDF is the version revised with her professor's feedback.
-10. Review the 2-paragraph bio and the originality statement wording.
+1. **Personalized land acknowledgement** from her Land-Based Learning class (current text is Humber-style, not allowed).
+2. **A and B reflective narratives** (100–150 words each); placeholders say "Coming soon".
+3. **Mentor Educator feedback** for the two C plans (if available).
+4. Whether A keeps both her documentation and the ECE 245 group "Colouring with Chalk" (if kept, re-add Harrison, 2014 to the APA list).
+5. Philosophy says Our Community Helpers / shadow corner were IB; learning stories say Gold Circle. Which is right?
+6. Her own PDFs: "Résumé" footer → "Resume"; "General Science Teacher" → "Science Teacher (General)"; PCM vs Biology in the degree.
+7. Approve the bio and originality statement wording; consent for public referee details.
+
+## Site-wide decisions (2026-11-27)
+
+- Header/footer badge under her name: **"OCT · ECE"** (set in `tools/sync-layout.js`). Home hero eyebrow: "Ontario Certified Teacher (OCT) · Early Childhood Educator (ECE)".
+- No badges beside the hero photo; no About photo (degree details card instead). Nothing may cover her face.
+- Experience on Home follows the new resume's 6 roles; "Science Teacher (General)" wording on the site.
