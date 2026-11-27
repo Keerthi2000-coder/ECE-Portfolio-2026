@@ -1438,3 +1438,11 @@ main { overflow-x: clip; }
 .pathway-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.4rem; }
 .pathway-head h3 { margin: 0; font-size: 1.45rem; }
 .pathway-head p { margin: .2rem 0 0; }
+
+/* About photo caption: full-width strip at the bottom (covers the certificate, keeps the face clear) */
+.about-photo .caption, .about-photo .caption:is(*) {
+  left: 10px; right: 10px; bottom: 10px; max-width: none;
+  padding: .7rem .95rem; font-size: .78rem; line-height: 1.4; border-radius: 12px;
+  background: rgba(22,36,58,.92); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+}
+.about-photo .caption strong { font-size: .92rem; margin-bottom: .15rem; }
