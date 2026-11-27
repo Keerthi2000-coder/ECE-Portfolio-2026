@@ -1446,3 +1446,10 @@ main { overflow-x: clip; }
   background: rgba(22,36,58,.92); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
 }
 .about-photo .caption strong { font-size: .92rem; margin-bottom: .15rem; }
+
+/* About photo caption: shown as a card below the photo (nothing covers the image) */
+.about-photo .caption {
+  position: static; margin-top: .8rem; max-width: none;
+  background: var(--ink); backdrop-filter: none; -webkit-backdrop-filter: none;
+  padding: .85rem 1.05rem; font-size: .84rem; border-radius: 14px; box-shadow: var(--shadow);
+}
