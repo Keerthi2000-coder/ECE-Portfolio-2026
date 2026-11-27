@@ -72,7 +72,7 @@ ${subs}
         <span class="brand-mark">KM</span>
         <span class="brand-text">
           <span class="brand-name">Keerthika Mohanmoorthy</span>
-          <span class="brand-role">Early Childhood Educator</span>
+          <span class="brand-role">OCT / ECE</span>
         </span>
       </a>
       <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
@@ -98,7 +98,7 @@ function footer() {
         <div class="footer-brand">
           <a class="brand" href="index.html">
             <span class="brand-mark">KM</span>
-            <span class="brand-text"><span class="brand-name">Keerthika Mohanmoorthy</span><span class="brand-role">Early Childhood Educator</span></span>
+            <span class="brand-text"><span class="brand-name">Keerthika Mohanmoorthy</span><span class="brand-role">OCT / ECE</span></span>
           </a>
           <p>Digital Showcase Portfolio, Early Childhood Education, Humber College. Toronto, Ontario.</p>
         </div>
