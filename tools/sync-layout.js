@@ -120,6 +120,7 @@ ${links}
         <span>&#169; <span data-year>2026</span> Keerthika Mohanmoorthy. All rights reserved.</span>
         <span>Statement of Originality &amp; Authenticity applies to every page of this portfolio.</span>
       </div>
+      <p class="site-credit">Website developed by <a href="https://cloudcan.ca/" target="_blank" rel="noopener">CloudCan Technologies</a>, a Toronto-based IT solutions and custom software development company. Need a website or software? <a href="https://cloudcan.ca/" target="_blank" rel="noopener">Visit cloudcan.ca</a></p>
     </div>
   </footer>`;
 }
